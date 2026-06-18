@@ -1,0 +1,87 @@
+<svg width="100%" height="100%" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="blur1">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" />
+    </filter>
+  </defs>
+
+  <!-- Animated floating circles - very subtle -->
+  <circle cx="150" cy="200" r="100" fill="#ffffff" opacity="0.04" filter="url(#blur1)">
+    <animate attributeName="cy" values="200;280;200" dur="8s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="700" cy="400" r="130" fill="#ffffff" opacity="0.03" filter="url(#blur1)">
+    <animate attributeName="cy" values="400;500;400" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="100" cy="850" r="150" fill="#ffffff" opacity="0.025" filter="url(#blur1)">
+    <animate attributeName="cy" values="850;950;850" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="750" cy="1000" r="120" fill="#ffffff" opacity="0.035" filter="url(#blur1)">
+    <animate attributeName="cy" values="1000;900;1000" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Geometric building shapes - very subtle -->
+  <g opacity="0.06" fill="none" stroke="#ffffff" stroke-width="2">
+    <!-- Building 1 -->
+    <rect x="40" y="280" width="90" height="240" rx="6" />
+    <line x1="40" y1="340" x2="130" y2="340" />
+    <line x1="40" y1="405" x2="130" y2="405" />
+    <line x1="40" y1="470" x2="130" y2="470" />
+    <line x1="85" y1="280" x2="85" y2="520" />
+    
+    <!-- Building 2 -->
+    <rect x="630" y="120" width="120" height="300" rx="6" />
+    <line x1="630" y1="180" x2="750" y2="180" />
+    <line x1="630" y1="250" x2="750" y2="250" />
+    <line x1="630" y1="320" x2="750" y2="320" />
+    <line x1="690" y1="120" x2="690" y2="420" />
+  </g>
+
+  <!-- Accent circles network -->
+  <g fill="#ffffff" opacity="0.05">
+    <circle cx="200" cy="150" r="4" />
+    <circle cx="420" cy="280" r="3" />
+    <circle cx="680" cy="80" r="3.5" />
+    <circle cx="80" cy="600" r="3" />
+    <circle cx="760" cy="720" r="4" />
+    <circle cx="340" cy="950" r="3" />
+    <circle cx="620" cy="1100" r="3.5" />
+    <circle cx="150" cy="1050" r="3" />
+  </g>
+
+  <!-- Connecting lines between circles -->
+  <g stroke="#ffffff" stroke-width="1" opacity="0.04">
+    <line x1="200" y1="150" x2="420" y2="280" />
+    <line x1="420" y1="280" x2="680" y2="80" />
+    <line x1="340" y1="950" x2="620" y2="1100" />
+  </g>
+
+  <!-- Wave pattern -->
+  <g opacity="0.05" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M 0 700 Q 200 650, 400 700 T 800 700">
+      <animate attributeName="d" 
+        values="M 0 700 Q 200 650, 400 700 T 800 700;
+                M 0 700 Q 200 750, 400 700 T 800 700;
+                M 0 700 Q 200 650, 400 700 T 800 700"
+        dur="6s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Diagonal accent lines -->
+  <g stroke="#ffffff" stroke-width="2" opacity="0.04">
+    <line x1="0" y1="200" x2="250" y2="0" />
+    <line x1="550" y1="0" x2="800" y2="250" />
+    <line x1="0" y1="750" x2="350" y2="1200" />
+    <line x1="450" y1="1200" x2="800" y2="750" />
+  </g>
+
+  <!-- Grid pattern - very faint -->
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.02"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1200" fill="url(#grid)" />
+</svg>

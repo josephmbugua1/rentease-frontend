@@ -1,0 +1,25 @@
+<svg width="540" height="140" viewBox="0 0 540 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1w" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="g2w" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="540" height="140" fill="transparent"/>
+
+  <circle cx="70" cy="70" r="46" stroke="url(#g1w)" stroke-width="10" stroke-linecap="round" stroke-dasharray="210 90"/>
+  <circle cx="70" cy="70" r="26" stroke="url(#g2w)" stroke-width="9" stroke-linecap="round" stroke-dasharray="120 60"/>
+  <circle cx="70" cy="70" r="8" fill="url(#g1w)"/>
+  <circle cx="26" cy="70" r="5" fill="#93c5fd"/>
+  <circle cx="114" cy="70" r="5" fill="#93c5fd"/>
+  <line x1="31" y1="70" x2="62" y2="70" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+  <line x1="78" y1="70" x2="109" y2="70" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+
+  <text x="145" y="67" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="2">JOETECH-HUB</text>
+  <text x="145" y="98" fill="#bfdbfe" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="500" letter-spacing="4">SOLUTIONS LTD</text>
+</svg>

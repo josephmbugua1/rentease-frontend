@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" fill="none">
+  <!-- Background -->
+  <rect width="680" height="440" rx="20" fill="#f8fafc"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="160" height="440" rx="20" fill="#0f172a"/>
+  <rect x="16" y="22" width="128" height="36" rx="10" fill="#1e293b"/>
+  <text x="80" y="44" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui,sans-serif" font-weight="600">RentEase</text>
+  
+  <!-- Sidebar nav items -->
+  <rect x="16" y="72" width="128" height="30" rx="8" fill="#0f766e"/>
+  <text x="32" y="91" fill="#e2e8f0" font-size="10" font-family="system-ui,sans-serif">Dashboard</text>
+  
+  <rect x="16" y="108" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="127" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Properties</text>
+
+  <rect x="16" y="144" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="163" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Tenants</text>
+  
+  <rect x="16" y="180" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="199" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Leases</text>
+  
+  <rect x="16" y="216" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="235" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Billing</text>
+
+  <rect x="16" y="252" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="271" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Maintenance</text>
+
+  <rect x="16" y="288" width="128" height="30" rx="8" fill="transparent"/>
+  <text x="32" y="307" fill="#94a3b8" font-size="10" font-family="system-ui,sans-serif">Reports</text>
+
+  <!-- Avatar bottom -->
+  <circle cx="80" cy="408" r="18" fill="#1e40af"/>
+  <text x="80" y="413" text-anchor="middle" fill="white" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Admin</text>
+
+  <!-- Main content area -->
+  <!-- Top bar -->
+  <rect x="172" y="16" width="490" height="40" rx="10" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="188" y="40" fill="#374151" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Portfolio Overview</text>
+  <rect x="570" y="24" width="80" height="24" rx="8" fill="#0f766e"/>
+  <text x="610" y="40" text-anchor="middle" fill="white" font-size="9" font-family="system-ui,sans-serif" font-weight="600">+ Add Property</text>
+
+  <!-- Stat cards row -->
+  <rect x="172" y="68" width="112" height="72" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="184" y="88" fill="#94a3b8" font-size="9" font-family="system-ui,sans-serif">Properties</text>
+  <text x="184" y="112" fill="#1e293b" font-size="22" font-family="system-ui,sans-serif" font-weight="700">24</text>
+  <rect x="184" y="122" width="40" height="6" rx="3" fill="#dcfce7"/>
+
+  <rect x="292" y="68" width="112" height="72" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="304" y="88" fill="#94a3b8" font-size="9" font-family="system-ui,sans-serif">Active Leases</text>
+  <text x="304" y="112" fill="#1e293b" font-size="22" font-family="system-ui,sans-serif" font-weight="700">87</text>
+  <rect x="304" y="122" width="52" height="6" rx="3" fill="#dbeafe"/>
+
+  <rect x="412" y="68" width="112" height="72" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="424" y="88" fill="#94a3b8" font-size="9" font-family="system-ui,sans-serif">Collected (mo.)</text>
+  <text x="424" y="112" fill="#1e293b" font-size="18" font-family="system-ui,sans-serif" font-weight="700">$94.2k</text>
+  <rect x="424" y="122" width="48" height="6" rx="3" fill="#fef3c7"/>
+
+  <rect x="532" y="68" width="112" height="72" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="544" y="88" fill="#94a3b8" font-size="9" font-family="system-ui,sans-serif">Open Requests</text>
+  <text x="544" y="112" fill="#1e293b" font-size="22" font-family="system-ui,sans-serif" font-weight="700">12</text>
+  <rect x="544" y="122" width="36" height="6" rx="3" fill="#fce7f3"/>
+
+  <!-- Chart area -->
+  <rect x="172" y="152" width="280" height="160" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="188" y="172" fill="#374151" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Revenue trend</text>
+  <!-- Chart bars -->
+  <rect x="196" y="250" width="22" height="44" rx="4" fill="#bfdbfe"/>
+  <rect x="226" y="232" width="22" height="62" rx="4" fill="#bfdbfe"/>
+  <rect x="256" y="220" width="22" height="74" rx="4" fill="#3b82f6"/>
+  <rect x="286" y="238" width="22" height="56" rx="4" fill="#bfdbfe"/>
+  <rect x="316" y="210" width="22" height="84" rx="4" fill="#3b82f6"/>
+  <rect x="346" y="226" width="22" height="68" rx="4" fill="#bfdbfe"/>
+  <rect x="376" y="200" width="22" height="94" rx="4" fill="#1d4ed8"/>
+  <!-- X labels -->
+  <text x="207" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Oct</text>
+  <text x="237" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Nov</text>
+  <text x="267" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Dec</text>
+  <text x="297" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Jan</text>
+  <text x="327" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Feb</text>
+  <text x="357" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Mar</text>
+  <text x="387" y="308" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="system-ui,sans-serif">Apr</text>
+
+  <!-- Recent activity panel -->
+  <rect x="464" y="152" width="198" height="160" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="480" y="172" fill="#374151" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Recent Activity</text>
+  <!-- Activity rows -->
+  <circle cx="484" cy="194" r="6" fill="#dcfce7"/>
+  <text x="496" y="198" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Lease signed — Unit 4B</text>
+
+  <circle cx="484" cy="218" r="6" fill="#dbeafe"/>
+  <text x="496" y="222" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Payment received — $1,800</text>
+
+  <circle cx="484" cy="242" r="6" fill="#fef3c7"/>
+  <text x="496" y="246" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Maintenance request opened</text>
+
+  <circle cx="484" cy="266" r="6" fill="#dcfce7"/>
+  <text x="496" y="270" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">New tenant onboarded</text>
+
+  <circle cx="484" cy="290" r="6" fill="#fce7f3"/>
+  <text x="496" y="294" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Invoice overdue — Unit 2A</text>
+
+  <!-- Tenant table at bottom -->
+  <rect x="172" y="324" width="490" height="100" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="188" y="344" fill="#374151" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Active Tenants</text>
+  <!-- Table header -->
+  <rect x="172" y="350" width="490" height="20" fill="#f8fafc"/>
+  <text x="188" y="364" fill="#94a3b8" font-size="8.5" font-family="system-ui,sans-serif">Tenant</text>
+  <text x="320" y="364" fill="#94a3b8" font-size="8.5" font-family="system-ui,sans-serif">Unit</text>
+  <text x="410" y="364" fill="#94a3b8" font-size="8.5" font-family="system-ui,sans-serif">Lease Expires</text>
+  <text x="520" y="364" fill="#94a3b8" font-size="8.5" font-family="system-ui,sans-serif">Status</text>
+  <!-- Row 1 -->
+  <text x="188" y="384" fill="#1e293b" font-size="8.5" font-family="system-ui,sans-serif">Sarah Mitchell</text>
+  <text x="320" y="384" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">4B</text>
+  <text x="410" y="384" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Dec 2026</text>
+  <rect x="518" y="374" width="44" height="16" rx="6" fill="#dcfce7"/>
+  <text x="540" y="385" text-anchor="middle" fill="#15803d" font-size="7.5" font-family="system-ui,sans-serif" font-weight="600">Active</text>
+  <!-- Row 2 -->
+  <text x="188" y="402" fill="#1e293b" font-size="8.5" font-family="system-ui,sans-serif">Kwame Osei</text>
+  <text x="320" y="402" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">2A</text>
+  <text x="410" y="402" fill="#374151" font-size="8.5" font-family="system-ui,sans-serif">Aug 2026</text>
+  <rect x="518" y="392" width="52" height="16" rx="6" fill="#fef3c7"/>
+  <text x="544" y="403" text-anchor="middle" fill="#a16207" font-size="7.5" font-family="system-ui,sans-serif" font-weight="600">Overdue</text>
+</svg>

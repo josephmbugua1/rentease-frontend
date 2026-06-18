@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" fill="none">
+  <!-- Sky gradient -->
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" fill="url(#skyGrad)"/>
+
+  <!-- Ground strip -->
+  <rect x="0" y="170" width="900" height="30" rx="0" fill="#d1fae5"/>
+
+  <!-- Building 1 - tall office -->
+  <rect x="30" y="60" width="80" height="112" rx="4" fill="#1e3a5f"/>
+  <!-- Windows -->
+  <rect x="40" y="70" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="60" y="70" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="80" y="70" width="14" height="12" rx="2" fill="#7dd3fc"/>
+  <rect x="40" y="90" width="14" height="12" rx="2" fill="#7dd3fc"/>
+  <rect x="60" y="90" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="80" y="90" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="40" y="110" width="14" height="12" rx="2" fill="#fef3c7"/>
+  <rect x="60" y="110" width="14" height="12" rx="2" fill="#fef3c7"/>
+  <rect x="80" y="110" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="40" y="130" width="14" height="12" rx="2" fill="#bae6fd"/>
+  <rect x="60" y="130" width="14" height="12" rx="2" fill="#fef3c7"/>
+  <rect x="80" y="130" width="14" height="12" rx="2" fill="#7dd3fc"/>
+  <!-- Door -->
+  <rect x="66" y="148" width="20" height="24" rx="2" fill="#93c5fd"/>
+
+  <!-- Building 2 - apartment block -->
+  <rect x="128" y="90" width="60" height="82" rx="4" fill="#334155"/>
+  <rect x="136" y="98" width="10" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="152" y="98" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="168" y="98" width="10" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="136" y="114" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="152" y="114" width="10" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="168" y="114" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="136" y="130" width="10" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="152" y="130" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="168" y="130" width="10" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="148" y="148" width="16" height="24" rx="2" fill="#7dd3fc"/>
+
+  <!-- Building 3 - modern glass tower -->
+  <rect x="210" y="30" width="100" height="142" rx="6" fill="#0c4a6e"/>
+  <rect x="214" y="34" width="92" height="134" rx="4" fill="#0e7490" fill-opacity="0.5"/>
+  <!-- Horizontal floor lines -->
+  <line x1="210" y1="54" x2="310" y2="54" stroke="#0369a1" stroke-width="1"/>
+  <line x1="210" y1="74" x2="310" y2="74" stroke="#0369a1" stroke-width="1"/>
+  <line x1="210" y1="94" x2="310" y2="94" stroke="#0369a1" stroke-width="1"/>
+  <line x1="210" y1="114" x2="310" y2="114" stroke="#0369a1" stroke-width="1"/>
+  <line x1="210" y1="134" x2="310" y2="134" stroke="#0369a1" stroke-width="1"/>
+  <line x1="210" y1="154" x2="310" y2="154" stroke="#0369a1" stroke-width="1"/>
+  <!-- Vertical pane dividers -->
+  <line x1="244" y1="30" x2="244" y2="172" stroke="#0369a1" stroke-width="1"/>
+  <line x1="278" y1="30" x2="278" y2="172" stroke="#0369a1" stroke-width="1"/>
+  <!-- Door -->
+  <rect x="243" y="148" width="24" height="24" rx="2" fill="#7dd3fc"/>
+
+  <!-- Building 4 - low row house -->
+  <rect x="328" y="110" width="100" height="62" rx="4" fill="#475569"/>
+  <!-- Roof -->
+  <polygon points="318,110 438,110 383,78" fill="#334155"/>
+  <rect x="358" y="130" width="18" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="384" y="130" width="18" height="9" rx="1" fill="#bae6fd"/>
+  <rect x="358" y="148" width="18" height="24" rx="2" fill="#7dd3fc"/>
+  <rect x="384" y="148" width="22" height="24" rx="2" fill="#93c5fd"/>
+
+  <!-- Building 5 - modern mixed use -->
+  <rect x="448" y="70" width="90" height="102" rx="4" fill="#1e3a5f"/>
+  <!-- Balconies hint -->
+  <rect x="444" y="80" width="94" height="6" rx="2" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="444" y="100" width="94" height="6" rx="2" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="444" y="120" width="94" height="6" rx="2" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="444" y="140" width="94" height="6" rx="2" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="456" y="88" width="12" height="8" rx="1" fill="#bae6fd"/>
+  <rect x="476" y="88" width="12" height="8" rx="1" fill="#fef3c7"/>
+  <rect x="496" y="88" width="12" height="8" rx="1" fill="#bae6fd"/>
+  <rect x="516" y="88" width="12" height="8" rx="1" fill="#fef3c7"/>
+  <rect x="456" y="108" width="12" height="8" rx="1" fill="#fef3c7"/>
+  <rect x="476" y="108" width="12" height="8" rx="1" fill="#bae6fd"/>
+  <rect x="496" y="108" width="12" height="8" rx="1" fill="#fef3c7"/>
+  <rect x="516" y="108" width="12" height="8" rx="1" fill="#bae6fd"/>
+  <rect x="480" y="148" width="18" height="24" rx="2" fill="#93c5fd"/>
+
+  <!-- Building 6 - brick style -->
+  <rect x="558" y="95" width="72" height="77" rx="4" fill="#92400e"/>
+  <rect x="566" y="103" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="582" y="103" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="598" y="103" width="10" height="9" rx="1" fill="#fed7aa"/>
+  <rect x="614" y="103" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="566" y="120" width="10" height="9" rx="1" fill="#fed7aa"/>
+  <rect x="582" y="120" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="598" y="120" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="614" y="120" width="10" height="9" rx="1" fill="#fed7aa"/>
+  <rect x="566" y="137" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <rect x="614" y="137" width="10" height="9" rx="1" fill="#fef3c7"/>
+  <!-- Brick lines -->
+  <line x1="558" y1="115" x2="630" y2="115" stroke="#78350f" stroke-width="0.8"/>
+  <line x1="558" y1="132" x2="630" y2="132" stroke="#78350f" stroke-width="0.8"/>
+  <line x1="558" y1="149" x2="630" y2="149" stroke="#78350f" stroke-width="0.8"/>
+  <rect x="583" y="148" width="20" height="24" rx="2" fill="#93c5fd"/>
+
+  <!-- Building 7 - tall condo -->
+  <rect x="650" y="40" width="80" height="132" rx="4" fill="#312e81"/>
+  <rect x="658" y="50" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="676" y="50" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="694" y="50" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="712" y="50" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="658" y="68" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="676" y="68" width="12" height="10" rx="2" fill="#fef3c7"/>
+  <rect x="694" y="68" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="712" y="68" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="658" y="86" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="676" y="86" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="694" y="86" width="12" height="10" rx="2" fill="#fef3c7"/>
+  <rect x="712" y="86" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="658" y="104" width="12" height="10" rx="2" fill="#fef3c7"/>
+  <rect x="676" y="104" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="694" y="104" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="712" y="104" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="658" y="122" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="676" y="122" width="12" height="10" rx="2" fill="#c7d2fe"/>
+  <rect x="694" y="122" width="12" height="10" rx="2" fill="#a5b4fc"/>
+  <rect x="712" y="122" width="12" height="10" rx="2" fill="#fef3c7"/>
+  <rect x="676" y="148" width="20" height="24" rx="2" fill="#818cf8"/>
+
+  <!-- Building 8 - small corner shop -->
+  <rect x="750" y="115" width="120" height="57" rx="4" fill="#166534"/>
+  <rect x="756" y="123" width="24" height="20" rx="2" fill="#bbf7d0"/>
+  <rect x="786" y="123" width="24" height="20" rx="2" fill="#86efac"/>
+  <rect x="816" y="123" width="24" height="20" rx="2" fill="#bbf7d0"/>
+  <rect x="846" y="123" width="16" height="20" rx="2" fill="#86efac"/>
+  <rect x="756" y="148" width="26" height="24" rx="2" fill="#4ade80"/>
+  <rect x="790" y="148" width="22" height="24" rx="2" fill="#86efac"/>
+  <!-- Awning -->
+  <rect x="750" y="112" width="120" height="8" rx="2" fill="#15803d"/>
+
+  <!-- Trees -->
+  <circle cx="420" cy="155" r="16" fill="#4ade80"/>
+  <rect x="417" y="163" width="6" height="10" fill="#92400e"/>
+  <circle cx="640" cy="158" r="12" fill="#22c55e"/>
+  <rect x="637" y="163" width="6" height="10" fill="#92400e"/>
+  <circle cx="880" cy="155" r="14" fill="#4ade80"/>
+  <rect x="877" y="162" width="6" height="10" fill="#92400e"/>
+
+  <!-- Sun -->
+  <circle cx="850" cy="35" r="22" fill="#fde68a"/>
+  <circle cx="850" cy="35" r="16" fill="#fbbf24"/>
+</svg>
